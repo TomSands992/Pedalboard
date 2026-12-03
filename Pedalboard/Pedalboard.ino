@@ -16,6 +16,10 @@ unsigned long lastDebounceTime = 0;
 void onControlChange(uint8_t channel, uint8_t controller, uint8_t value, uint16_t timestamp)
 {
     Serial.printf("Received control change : channel %d, controller %d, value %d (timestamp %dms)\n", channel, controller, value, timestamp);
+
+    if (condition) {
+    statements
+    }
 }
 
 
